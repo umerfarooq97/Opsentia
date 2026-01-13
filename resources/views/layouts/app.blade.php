@@ -3,10 +3,10 @@
 
 <head>
     <meta charset="utf-8">
-    <title>@yield('title', 'HighTech - IT Solutions Website Template')</title>
+    <title>@yield('title', 'Opsentia | DevOps, AI/ML, Full Stack Web Development')</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="" name="keywords">
-    <meta content="" name="description">
+    <meta content="DevOps, AI/ML, Full Stack Development, Cloud Infrastructure, Software Development, Opsentia" name="keywords">
+    <meta content="Opsentia is a leading software company specializing in DevOps, AI/ML, Full Stack Web Development, and Cloud Infrastructure solutions." name="description">
 
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">

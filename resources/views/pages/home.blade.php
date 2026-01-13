@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Contact Us')
+@section('title', 'Opsentia')
 
 @section('content')
     <!-- Carousel Start -->
@@ -16,8 +16,8 @@
                     <div class="carousel-caption">
                         <div class="container carousel-content">
                             <h6 class="text-secondary h4 animated fadeInUp">Best IT Solutions</h6>
-                            <h1 class="text-white display-1 mb-4 animated fadeInRight">An Innovative IT Solutions Agency</h1>
-                            <p class="mb-4 text-white fs-5 animated fadeInDown">Lorem ipsum dolor sit amet elit. Sed efficitur quis purus ut interdum. Pellentesque aliquam dolor eget urna ultricies tincidunt.</p>
+                            <h1 class="text-white display-1 mb-4 animated fadeInRight">Transform Your Business with Opsentia</h1>
+                            <p class="mb-4 text-white fs-5 animated fadeInDown">Leading software company specializing in DevOps, AI/ML, Full Stack Web Development, and Cloud Infrastructure solutions.</p>
                             <a href="" class="me-2"><button type="button" class="px-4 py-sm-3 px-sm-5 btn btn-primary rounded-pill carousel-content-btn1 animated fadeInLeft">Read More</button></a>
                             <a href="" class="ms-2"><button type="button" class="px-4 py-sm-3 px-sm-5 btn btn-primary rounded-pill carousel-content-btn2 animated fadeInRight">Contact Us</button></a>
                         </div>
@@ -27,9 +27,9 @@
                     <img src="img/carousel-2.jpg" class="img-fluid" alt="Second slide">
                     <div class="carousel-caption">
                         <div class="container carousel-content">
-                            <h6 class="text-secondary h4 animated fadeInUp">Best IT Solutions</h6>
-                            <h1 class="text-white display-1 mb-4 animated fadeInLeft">Quality Digital Services You Really Need!</h1>
-                            <p class="mb-4 text-white fs-5 animated fadeInDown">Lorem ipsum dolor sit amet elit. Sed efficitur quis purus ut interdum. Pellentesque aliquam dolor eget urna ultricies tincidunt.</p>
+                            <h6 class="text-secondary h4 animated fadeInUp">Innovation & Excellence</h6>
+                            <h1 class="text-white display-1 mb-4 animated fadeInLeft">Cutting-Edge Technology Solutions You Can Trust</h1>
+                            <p class="mb-4 text-white fs-5 animated fadeInDown">From AI-powered applications to cloud infrastructure, we deliver enterprise-grade solutions that scale with your business.</p>
                             <a href="" class="me-2"><button type="button" class="px-4 py-sm-3 px-sm-5 btn btn-primary rounded-pill carousel-content-btn1 animated fadeInLeft">Read More</button></a>
                             <a href="" class="ms-2"><button type="button" class="px-4 py-sm-3 px-sm-5 btn btn-primary rounded-pill carousel-content-btn2 animated fadeInRight">Contact Us</button></a>
                         </div>
@@ -68,7 +68,7 @@
                 <div class="col-lg-3 wow fadeIn" data-wow-delay=".5s">
                     <div class="d-flex counter">
                         <h1 class="me-3 text-primary counter-value">120</h1>
-                        <h5 class="text-white mt-1">Total clients who love HighTech</h5>
+                        <h5 class="text-white mt-1">Total clients who love Opsentia</h5>
                     </div>
                 </div>
                 <div class="col-lg-3 wow fadeIn" data-wow-delay=".7s">
@@ -97,9 +97,9 @@
                 </div>
                 <div class="col-lg-7 col-md-6 col-sm-12 wow fadeIn" data-wow-delay=".5s">
                     <h5 class="text-primary">About Us</h5>
-                    <h1 class="mb-4">About HighTech Agency And It's Innovative IT Solutions</h1>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed efficitur quis purus ut interdum. Pellentesque aliquam dolor eget urna ultricies tincidunt. Nam volutpat libero sit amet leo cursus, ac viverra eros tristique. Morbi quis quam mi. Cras vel gravida eros. Proin scelerisque quam nec elementum viverra. Suspendisse viverra hendrerit diam in tempus. Etiam gravida justo nec erat vestibulum, et malesuada augue laoreet.</p>
-                    <p class="mb-4">Pellentesque aliquam dolor eget urna ultricies tincidunt. Nam volutpat libero sit amet leo cursus, ac viverra eros tristique. Morbi quis quam mi. Cras vel gravida eros. Proin scelerisque quam nec elementum viverra. Suspendisse viverra hendrerit diam in tempus.</p>
+                    <h1 class="mb-4">About Opsentia - Innovative Software Solutions</h1>
+                    <p>Opsentia is a premier software development company founded by Muhammad Umer Farooq and Aneeqa Kamran. We specialize in delivering cutting-edge solutions across DevOps, AI/ML, Full Stack Web Development, and Cloud Infrastructure.</p>
+                    <p class="mb-4">With 5+ dedicated full-stack teams comprising Project Managers, QA Testers, Front End Developers, Backend Engineers, DevOps Engineers, and AI Specialists, we bring enterprise-level expertise to every project. Our mission is to transform businesses through innovative technology solutions that drive measurable results.</p>
                     <a href="" class="btn btn-secondary rounded-pill px-5 py-3 text-white">More Details</a>
                 </div>
             </div>
@@ -116,74 +116,49 @@
                 <h1>Services Built Specifically For Your Business</h1>
             </div>
             <div class="row g-5 services-inner">
-                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay=".3s">
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay=".3s">
                     <div class="services-item bg-light">
                         <div class="p-4 text-center services-content">
                             <div class="services-content-icon">
-                                <i class="fa fa-code fa-7x mb-4 text-primary"></i>
-                                <h4 class="mb-3">Web Design</h4>
-                                <p class="mb-4">Lorem ipsum dolor sit amet elit. Sed efficitur quis purus ut interdum. Aliquam dolor eget urna ultricies tincidunt.</p>
-                                <a href="" class="btn btn-secondary text-white px-5 py-3 rounded-pill">Read More</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay=".5s">
-                    <div class="services-item bg-light">
-                        <div class="p-4 text-center services-content">
-                            <div class="services-content-icon">
-                                <i class="fa fa-file-code fa-7x mb-4 text-primary"></i>
+                                <i class="fa fa-laptop-code fa-7x mb-4 text-primary"></i>
                                 <h4 class="mb-3">Web Development</h4>
-                                <p class="mb-4">Lorem ipsum dolor sit amet elit. Sed efficitur quis purus ut interdum. Aliquam dolor eget urna ultricies tincidunt.</p>
+                                <p class="mb-4">Build powerful web applications with Laravel, React, and modern frameworks. Full-stack solutions from concept to deployment.</p>
                                 <a href="" class="btn btn-secondary text-white px-5 py-3 rounded-pill">Read More</a>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay=".7s">
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay=".5s">
                     <div class="services-item bg-light">
                         <div class="p-4 text-center services-content">
                             <div class="services-content-icon">
-                                <i class="fa fa-external-link-alt fa-7x mb-4 text-primary"></i>
-                                <h4 class="mb-3">UI/UX Design</h4>
-                                <p class="mb-4">Lorem ipsum dolor sit amet elit. Sed efficitur quis purus ut interdum. Aliquam dolor eget urna ultricies tincidunt.</p>
+                                <i class="fa fa-mobile-alt fa-7x mb-4 text-primary"></i>
+                                <h4 class="mb-3">App Development</h4>
+                                <p class="mb-4">Create stunning mobile applications with React Native and Flutter. Cross-platform apps with native performance and user experience.</p>
                                 <a href="" class="btn btn-secondary text-white px-5 py-3 rounded-pill">Read More</a>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay=".3s">
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay=".7s">
                     <div class="services-item bg-light">
                         <div class="p-4 text-center services-content">
                             <div class="services-content-icon">
-                                <i class="fas fa-user-secret fa-7x mb-4 text-primary"></i>
-                                <h4 class="mb-3">Web Cecurity</h4>
-                                <p class="mb-4">Lorem ipsum dolor sit amet elit. Sed efficitur quis purus ut interdum. Aliquam dolor eget urna ultricies tincidunt.</p>
-                                <a href="" class="btn btn-secondary text-white px-5 py-3 rounded-pill">Read More</a>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay=".5s">
-                    <div class="services-item bg-light">
-                        <div class="p-4 text-center services-content">
-                            <div class="services-content-icon">
-                                <i class="fa fa-envelope-open fa-7x mb-4 text-primary"></i>
-                                <h4 class="mb-3">Digital Marketing</h4>
-                                <p class="mb-4">Lorem ipsum dolor sit amet elit. Sed efficitur quis purus ut interdum. Aliquam dolor eget urna ultricies tincidunt.</p>
+                                <i class="fa fa-brain fa-7x mb-4 text-primary"></i>
+                                <h4 class="mb-3">AI/ML</h4>
+                                <p class="mb-4">Harness artificial intelligence and machine learning with custom models, NLP, computer vision, and predictive analytics solutions.</p>
                                 <a href="" class="btn btn-secondary text-white px-5 py-3 rounded-pill">Read More</a>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay=".7s">
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay=".9s">
                     <div class="services-item bg-light">
                         <div class="p-4 text-center services-content">
                             <div class="services-content-icon">
-                                <i class="fas fa-laptop fa-7x mb-4 text-primary"></i>
-                                <h4 class="mb-3">Programming</h4>
-                                <p class="mb-4">Lorem ipsum dolor sit amet elit. Sed efficitur quis purus ut interdum. Aliquam dolor eget urna ultricies tincidunt.</p>
+                                <i class="fa fa-cogs fa-7x mb-4 text-primary"></i>
+                                <h4 class="mb-3">DevOps</h4>
+                                <p class="mb-4">Streamline development with CI/CD pipelines, Docker, Kubernetes, infrastructure as code, and automated monitoring solutions.</p>
                                 <a href="" class="btn btn-secondary text-white px-5 py-3 rounded-pill">Read More</a>
                             </div>
                         </div>
@@ -199,207 +174,145 @@
     <div class="container-fluid project py-5 mb-5">
         <div class="container">
             <div class="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 600px;">
-                <h5 class="text-primary">Our Project</h5>
-                <h1>Our Recently Completed Projects</h1>
+                <h5 class="text-primary">Our Projects</h5>
+                <h1>Industry-Level Projects Across Our Core Services</h1>
             </div>
+            
+            @php
+                $allProjects = array_merge(
+                    config('projects.web_dev', []),
+                    config('projects.app_dev', []),
+                    config('projects.ai_ml', []),
+                    config('projects.devops', [])
+                );
+                $displayProjects = $allProjects; // Display all 20 projects
+            @endphp
+            
             <div class="row g-5">
-                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay=".3s">
+                @foreach($displayProjects as $index => $project)
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay=".{{ 3 + ($index * 2) }}s">
                     <div class="project-item">
                         <div class="project-img">
-                            <img src="img/project-1.jpg" class="img-fluid w-100 rounded" alt="">
+                            @if(isset($project['screenshots']) && count($project['screenshots']) > 0)
+                                <img src="{{ $project['screenshots'][0] }}" 
+                                     class="img-fluid w-100 rounded" 
+                                     alt="{{ $project['name'] }}"
+                                     onerror="this.src='img/project-{{ ($index % 6) + 1 }}.jpg'">
+                            @else
+                                <img src="img/project-{{ ($index % 6) + 1 }}.jpg" 
+                                     class="img-fluid w-100 rounded" 
+                                     alt="{{ $project['name'] }}">
+                            @endif
                             <div class="project-content">
-                                <a href="#" class="text-center">
-                                    <h4 class="text-secondary">Web design</h4>
-                                    <p class="m-0 text-white">Web Analysis</p>
+                                <a href="#" class="text-center" data-bs-toggle="modal" data-bs-target="#projectModal{{ $index }}">
+                                    <h4 class="text-secondary">{{ $project['name'] }}</h4>
+                                    <p class="m-0 text-white">{{ $project['category'] }}</p>
+                                    <small class="text-white-50 d-block mt-2">
+                                        <i class="fa fa-images me-1"></i>View Gallery ({{ count($project['screenshots'] ?? []) }} images)
+                                    </small>
+                                    <small class="text-white-50 d-block mt-1">{{ $project['tech_stack'] }}</small>
                                 </a>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay=".5s">
-                    <div class="project-item">
-                        <div class="project-img">
-                            <img src="img/project-2.jpg" class="img-fluid w-100 rounded" alt="">
-                            <div class="project-content">
-                                <a href="#" class="text-center">
-                                    <h4 class="text-secondary">Cyber Security</h4>
-                                    <p class="m-0 text-white">Cyber Security Core</p>
+                
+                <!-- Project Modal -->
+                <div class="modal fade" id="projectModal{{ $index }}" tabindex="-1" aria-labelledby="projectModalLabel{{ $index }}" aria-hidden="true">
+                    <div class="modal-dialog modal-xl modal-dialog-centered">
+                        <div class="modal-content bg-dark text-white">
+                            <div class="modal-header border-secondary">
+                                <div>
+                                    <h3 class="modal-title text-primary" id="projectModalLabel{{ $index }}">{{ $project['name'] }}</h3>
+                                    <p class="text-secondary mb-0">{{ $project['category'] }}</p>
+                                </div>
+                                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <div class="row mb-4">
+                                    <div class="col-12">
+                                        <p class="lead">{{ $project['description'] }}</p>
+                                        <p class="mb-2">
+                                            <strong class="text-primary">Technology Stack:</strong> 
+                                            <span class="text-white-50">{{ $project['tech_stack'] }}</span>
+                                        </p>
+                                        <a href="{{ $project['github'] }}" target="_blank" class="btn btn-primary btn-sm">
+                                            <i class="fab fa-github me-2"></i>View on GitHub
+                                        </a>
+                                    </div>
+                                </div>
+                                
+                                @if(isset($project['screenshots']) && count($project['screenshots']) > 0)
+                                <div class="row">
+                                    <div class="col-12">
+                                        <h5 class="text-primary mb-3">
+                                            <i class="fa fa-images me-2"></i>Project Screenshots
+                                        </h5>
+                                    </div>
+                                </div>
+                                <div id="carousel{{ $index }}" class="carousel slide" data-bs-ride="carousel">
+                                    <div class="carousel-indicators">
+                                        @foreach($project['screenshots'] as $ssIndex => $screenshot)
+                                        <button type="button" data-bs-target="#carousel{{ $index }}" 
+                                                data-bs-slide-to="{{ $ssIndex }}" 
+                                                class="{{ $ssIndex === 0 ? 'active' : '' }}" 
+                                                aria-current="{{ $ssIndex === 0 ? 'true' : 'false' }}" 
+                                                aria-label="Slide {{ $ssIndex + 1 }}"></button>
+                                        @endforeach
+                                    </div>
+                                    <div class="carousel-inner rounded">
+                                        @foreach($project['screenshots'] as $ssIndex => $screenshot)
+                                        <div class="carousel-item {{ $ssIndex === 0 ? 'active' : '' }}">
+                                            <img src="{{ $screenshot }}" 
+                                                 class="d-block w-100 rounded" 
+                                                 alt="Screenshot {{ $ssIndex + 1 }}"
+                                                 style="max-height: 500px; object-fit: contain; background: #1a1a1a;"
+                                                 onerror="this.src='img/project-{{ ($index % 6) + 1 }}.jpg'">
+                                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded">
+                                                <p class="mb-0">Screenshot {{ $ssIndex + 1 }} of {{ count($project['screenshots']) }}</p>
+                                            </div>
+                                        </div>
+                                        @endforeach
+                                    </div>
+                                    <button class="carousel-control-prev" type="button" data-bs-target="#carousel{{ $index }}" data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                        <span class="visually-hidden">Previous</span>
+                                    </button>
+                                    <button class="carousel-control-next" type="button" data-bs-target="#carousel{{ $index }}" data-bs-slide="next">
+                                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                        <span class="visually-hidden">Next</span>
+                                    </button>
+                                </div>
+                                @endif
+                            </div>
+                            <div class="modal-footer border-secondary">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                <a href="{{ $project['github'] }}" target="_blank" class="btn btn-primary">
+                                    <i class="fab fa-github me-2"></i>View Repository
                                 </a>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay=".7s">
-                    <div class="project-item">
-                        <div class="project-img">
-                            <img src="img/project-3.jpg" class="img-fluid w-100 rounded" alt="">
-                            <div class="project-content">
-                                <a href="#" class="text-center">
-                                    <h4 class="text-secondary">Mobile Info</h4>
-                                    <p class="m-0 text-white">Upcomming Phone</p>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay=".3s">
-                    <div class="project-item">
-                        <div class="project-img">
-                            <img src="img/project-4.jpg" class="img-fluid w-100 rounded" alt="">
-                            <div class="project-content">
-                                <a href="#" class="text-center">
-                                    <h4 class="text-secondary">Web Development</h4>
-                                    <p class="m-0 text-white">Web Analysis</p>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay=".5s">
-                    <div class="project-item">
-                        <div class="project-img">
-                            <img src="img/project-5.jpg" class="img-fluid w-100 rounded" alt="">
-                            <div class="project-content">
-                                <a href="#" class="text-center">
-                                    <h4 class="text-secondary">Digital Marketing</h4>
-                                    <p class="m-0 text-white">Marketing Analysis</p>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay=".7s">
-                    <div class="project-item">
-                        <div class="project-img">
-                            <img src="img/project-6.jpg" class="img-fluid w-100 rounded" alt="">
-                            <div class="project-content">
-                                <a href="#" class="text-center">
-                                    <h4 class="text-secondary">keyword Research</h4>
-                                    <p class="m-0 text-white">keyword Analysis</p>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                @endforeach
             </div>
+            
+
         </div>
     </div>
     <!-- Project End -->
 
 
-    <!-- Blog Start -->
-    <div class="container-fluid blog py-5 mb-5">
-        <div class="container">
-            <div class="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 600px;">
-                <h5 class="text-primary">Our Blog</h5>
-                <h1>Latest Blog & News</h1>
-            </div>
-            <div class="row g-5 justify-content-center">
-                <div class="col-lg-6 col-xl-4 wow fadeIn" data-wow-delay=".3s">
-                    <div class="blog-item position-relative bg-light rounded">
-                        <img src="img/blog-1.jpg" class="img-fluid w-100 rounded-top" alt="">
-                        <span class="position-absolute px-4 py-3 bg-primary text-white rounded" style="top: -28px; right: 20px;">Web Design</span>
-                        <div class="blog-btn d-flex justify-content-between position-relative px-3" style="margin-top: -75px;">
-                            <div class="blog-icon btn btn-secondary px-3 rounded-pill my-auto">
-                                <a href="" class="btn text-white">Read More</a>
-                            </div>
-                            <div class="blog-btn-icon btn btn-secondary px-4 py-3 rounded-pill ">
-                                <div class="blog-icon-1">
-                                    <p class="text-white px-2">Share<i class="fa fa-arrow-right ms-3"></i></p>
-                                </div>
-                                <div class="blog-icon-2">
-                                    <a href="" class="btn me-1"><i class="fab fa-facebook-f text-white"></i></a>
-                                    <a href="" class="btn me-1"><i class="fab fa-twitter text-white"></i></a>
-                                    <a href="" class="btn me-1"><i class="fab fa-instagram text-white"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="blog-content text-center position-relative px-3" style="margin-top: -25px;">
-                            <img src="img/admin.jpg" class="img-fluid rounded-circle border border-4 border-white mb-3" alt="">
-                            <h5 class="">By Daniel Martin</h5>
-                            <span class="text-secondary">24 March 2023</span>
-                            <p class="py-2">Lorem ipsum dolor sit amet elit. Sed efficitur quis purus ut interdum. Aliquam dolor eget urna ultricies tincidunt libero sit amet</p>
-                        </div>
-                        <div class="blog-coment d-flex justify-content-between px-4 py-2 border bg-primary rounded-bottom">
-                            <a href="" class="text-white"><small><i class="fas fa-share me-2 text-secondary"></i>5324 Share</small></a>
-                            <a href="" class="text-white"><small><i class="fa fa-comments me-2 text-secondary"></i>5 Comments</small></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 col-xl-4 wow fadeIn" data-wow-delay=".5s">
-                    <div class="blog-item position-relative bg-light rounded">
-                        <img src="img/blog-2.jpg" class="img-fluid w-100 rounded-top" alt="">
-                        <span class="position-absolute px-4 py-3 bg-primary text-white rounded" style="top: -28px; right: 20px;">Development</span>
-                        <div class="blog-btn d-flex justify-content-between position-relative px-3" style="margin-top: -75px;">
-                            <div class="blog-icon btn btn-secondary px-3 rounded-pill my-auto">
-                                <a href="" class="btn text-white ">Read More</a>
-                            </div>
-                            <div class="blog-btn-icon btn btn-secondary px-4 py-3 rounded-pill ">
-                                <div class="blog-icon-1">
-                                    <p class="text-white px-2">Share<i class="fa fa-arrow-right ms-3"></i></p>
-                                </div>
-                                <div class="blog-icon-2">
-                                    <a href="" class="btn me-1"><i class="fab fa-facebook-f text-white"></i></a>
-                                    <a href="" class="btn me-1"><i class="fab fa-twitter text-white"></i></a>
-                                    <a href="" class="btn me-1"><i class="fab fa-instagram text-white"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="blog-content text-center position-relative px-3" style="margin-top: -25px;">
-                            <img src="img/admin.jpg" class="img-fluid rounded-circle border border-4 border-white mb-3" alt="">
-                            <h5 class="">By Daniel Martin</h5>
-                            <span class="text-secondary">23 April 2023</span>
-                            <p class="py-2">Lorem ipsum dolor sit amet elit. Sed efficitur quis purus ut interdum. Aliquam dolor eget urna ultricies tincidunt libero sit amet</p>
-                        </div>
-                        <div class="blog-coment d-flex justify-content-between px-4 py-2 border bg-primary rounded-bottom">
-                            <a href="" class="text-white"><small><i class="fas fa-share me-2 text-secondary"></i>5324 Share</small></a>
-                            <a href="" class="text-white"><small><i class="fa fa-comments me-2 text-secondary"></i>5 Comments</small></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 col-xl-4 wow fadeIn" data-wow-delay=".7s">
-                    <div class="blog-item position-relative bg-light rounded">
-                        <img src="img/blog-3.jpg" class="img-fluid w-100 rounded-top" alt="">
-                        <span class="position-absolute px-4 py-3 bg-primary text-white rounded" style="top: -28px; right: 20px;">Mobile App</span>
-                        <div class="blog-btn d-flex justify-content-between position-relative px-3" style="margin-top: -75px;">
-                            <div class="blog-icon btn btn-secondary px-3 rounded-pill my-auto">
-                                <a href="" class="btn text-white ">Read More</a>
-                            </div>
-                            <div class="blog-btn-icon btn btn-secondary px-4 py-3 rounded-pill ">
-                                <div class="blog-icon-1">
-                                    <p class="text-white px-2">Share<i class="fa fa-arrow-right ms-3"></i></p>
-                                </div>
-                                <div class="blog-icon-2">
-                                    <a href="" class="btn me-1"><i class="fab fa-facebook-f text-white"></i></a>
-                                    <a href="" class="btn me-1"><i class="fab fa-twitter text-white"></i></a>
-                                    <a href="" class="btn me-1"><i class="fab fa-instagram text-white"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="blog-content text-center position-relative px-3" style="margin-top: -25px;">
-                            <img src="img/admin.jpg" class="img-fluid rounded-circle border border-4 border-white mb-3" alt="">
-                            <h5 class="">By Daniel Martin</h5>
-                            <span class="text-secondary">30 jan 2023</span>
-                            <p class="py-2">Lorem ipsum dolor sit amet elit. Sed efficitur quis purus ut interdum. Aliquam dolor eget urna ultricies tincidunt libero sit amet</p>
-                        </div>
-                        <div class="blog-coments d-flex justify-content-between px-4 py-2 border bg-primary rounded-bottom">
-                            <a href="" class="text-white"><small><i class="fas fa-share me-2 text-secondary"></i>5324 Share</small></a>
-                            <a href="" class="text-white"><small><i class="fa fa-comments me-2 text-secondary"></i>5 Comments</small></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Blog End -->
+
 
 
     <!-- Team Start -->
     <div class="container-fluid py-5 mb-5 team">
         <div class="container">
-            <div class="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 600px;">
+            <div class="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 800px;">
                 <h5 class="text-primary">Our Team</h5>
-                <h1>Meet our expert Team</h1>
+                <h1>Meet Our Leadership & Expert Teams</h1>
+                <p class="mt-3">Founded by Muhammad Umer Farooq and Aneeqa Kamran, Opsentia is powered by 5+ full-stack teams. Each team includes a Project Manager, QA Tester, Front End Developer, Backend Engineer, DevOps Engineer, and AI Specialist.</p>
             </div>
             <div class="owl-carousel team-carousel wow fadeIn" data-wow-delay=".5s">
                 <div class="rounded team-item">
@@ -409,8 +322,8 @@
                                 <img src="img/team-1.jpg" class="img-fluid w-100 rounded-circle" alt="">
                             </div>
                             <div class="team-name text-center py-3">
-                                <h4 class="">Full Name</h4>
-                                <p class="m-0">Designation</p>
+                                <h4 class="">Muhammad Umer Farooq</h4>
+                                <p class="m-0">Founder & CEO</p>
                             </div>
                             <div class="team-icon d-flex justify-content-center pb-4">
                                 <a class="btn btn-square btn-secondary text-white rounded-circle m-1" href=""><i class="fab fa-facebook-f"></i></a>
@@ -428,8 +341,8 @@
                                 <img src="img/team-2.jpg" class="img-fluid w-100 rounded-circle" alt="">
                             </div>
                             <div class="team-name text-center py-3">
-                                <h4 class="">Full Name</h4>
-                                <p class="m-0">Designation</p>
+                                <h4 class="">Aneeqa Kamran</h4>
+                                <p class="m-0">Co-Founder & COO</p>
                             </div>
                             <div class="team-icon d-flex justify-content-center pb-4">
                                 <a class="btn btn-square btn-secondary text-white rounded-circle m-1" href=""><i class="fab fa-facebook-f"></i></a>
@@ -587,8 +500,8 @@
         <div class="container">
             <div class="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 600px;">
                 <h5 class="text-primary">Get In Touch</h5>
-                <h1 class="mb-3">Contact for any query</h1>
-                <p class="mb-2">The contact form is currently inactive. Get a functional and working contact form with Ajax & PHP in a few minutes. Just copy and paste the files, add a little code and you're done. <a href="https://htmlcodex.com/contact-form">Download Now</a>.</p>
+                <h1 class="mb-3">Contact Opsentia</h1>
+                <p class="mb-2">Ready to transform your business with cutting-edge technology? Get in touch with our team of experts today.</p>
             </div>
             <div class="contact-detail position-relative p-5">
                 <div class="row g-5 mb-5 justify-content-center">
@@ -610,7 +523,7 @@
                             </div>
                             <div class="ms-3">
                                 <h4 class="text-primary">Call Us</h4>
-                                <a class="h5" href="tel:+0123456789" target="_blank">+012 3456 7890</a>
+                                <a class="h5" href="tel:+923229552627" target="_blank">+92 322 9552627</a>
                             </div>
                         </div>
                     </div>
@@ -621,7 +534,7 @@
                             </div>
                             <div class="ms-3">
                                 <h4 class="text-primary">Email Us</h4>
-                                <a class="h5" href="mailto:info@example.com" target="_blank">info@example.com</a>
+                                <a class="h5" href="mailto:opsentia.solutions@gmail.com" target="_blank">opsentia.solutions@gmail.com</a>
                             </div>
                         </div>
                     </div>
